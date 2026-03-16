@@ -1,2 +1,2 @@
 # Trend
-231414
+Market direction pattern
